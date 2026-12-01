@@ -1,0 +1,17 @@
+{
+  "title": "ppanel-tutorial",
+  "description": "Panghuli Studio fork · perfect-panel/ppanel-tutorial",
+  "navigation": {
+    "Overview": "#overview",
+    "Issues": "https://github.com/panghuli-studio/ppanel-tutorial/issues",
+    "Support": "#support"
+  },
+  "private": false,
+  "badges": [
+    {
+      "label": "Upstream",
+      "image": "https://img.shields.io/badge/upstream-perfect--panel%2Fppanel--tutorial-8b5cf6?style=flat-square",
+      "url": "https://github.com/perfect-panel/ppanel-tutorial"
+    }
+  ]
+}
